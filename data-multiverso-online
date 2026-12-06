@@ -1,0 +1,41 @@
+{
+
+  "data": [
+    {
+      "id": 1,
+      "nombre": "Gears of war judgment",
+      "descripcion": "juego de xbox 360 en perfecto estado",
+      "precio": 60000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/xd8STCYZ/juego360.png","https://i.postimg.cc/6QqN53wS/juego3602.png"]
+    },
+    {
+      "id": 2,
+      "nombre": "call of duty black ops 3",
+      "descripcion": "juego para playstation 3 en perfecto estado",
+      "precio": 70000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/BvbGQ6sR/juegops3bo3.png","https://i.postimg.cc/vmTdHBMp/juegops3bo3abierto.png"]
+    },{
+      "id": 3,
+      "nombre": "libro el jugador",
+      "descripcion": "Autor: Fiodor Dostoievski, Editorial: Alianza Editorial, Año de publicación: 2019, Idioma: Español, ISBN: 9788420679493",
+      "precio": 20000,
+      "categoria": "libros",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/6QPx7Xp5/librodostoyeski.png"]
+    }
+    ,{
+      "id": 4,
+      "nombre": "Play station 1",
+      "descripcion": "Consola Play Station 1 slim en perfecto estado, incluye 1 control y 4 juegos",
+      "precio": 200000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/jj1YWbSL/ps1.png","https://i.postimg.cc/fbPQ3NRM/juegosps1.png"]
+    }
+    
+  ]
+}
