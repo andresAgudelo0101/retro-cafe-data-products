@@ -30,11 +30,38 @@
     ,{
       "id": 4,
       "nombre": "Play station 1",
-      "descripcion": "Consola Play Station 1 slim en perfecto estado, incluye 1 control y 4 juegos",
+      "descripcion": "Consola Play Station 1 slim en buen estado, incluye 1 control  y 4 juegos",
       "precio": 200000,
       "categoria": "videojuegos",
       "disponible": true,
       "imagenes": ["https://i.postimg.cc/jj1YWbSL/ps1.png","https://i.postimg.cc/fbPQ3NRM/juegosps1.png"]
+    }
+   ,{
+      "id": 5,
+      "nombre": "Harry potter",
+      "descripcion": "Harry potter y el misterio del principe (usado)",
+      "precio": 30000,
+      "categoria": "libros",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/xdZVk211/libroharry.png"]
+    } 
+    ,{
+      "id": 6,
+      "nombre": "God of war collection",
+      "descripcion": "videojuego de play station 3 (usado)",
+      "precio": 60000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/6QqN53tW/juegops3gow.png","https://i.postimg.cc/0Njq2QP5/juegops3gowabierto.png"]
+    }
+   ,{
+      "id": 7,
+      "nombre": "Call of duty black ops",
+      "descripcion": "videojuego de play station 3 (usado)",
+      "precio": 70000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/YS0wq9k5/juegops3codb1.png","https://i.postimg.cc/zfv1XB8m/juegops3codb1abierto.png"]
     }
     
   ]
