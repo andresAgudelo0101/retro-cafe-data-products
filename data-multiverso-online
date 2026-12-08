@@ -111,10 +111,7 @@
   ,{
       "id": 13,
       "nombre": "Kill Bill",
-      "descripcion": "Lleva la saga completa de Quentin Tarantino protagonizada por Uma Thurman en formato físico DVD.
-• Género: Acción, Artes Marciales y Suspenso.
-• Formato: DVD físico (incluye Volumen 1 y Volumen 2).
-• Sinopsis: Tras despertar de un coma de cuatro años después de ser traicionada el día de su boda, "La Novia" emprende una implacable venganza alrededor del mundo contra su antiguo escuadrón de asesinos, culminando en su enfrentamiento final contra Bill.",
+      "descripcion": "Lleva la saga completa de Quentin Tarantino protagonizada por Uma Thurman en formato físico DVD. • Género: Acción, Artes Marciales y Suspenso. • Formato: DVD físico (incluye Volumen 1 y Volumen 2). • Sinopsis: Tras despertar de un coma de cuatro años después de ser traicionada el día de su boda, La Novia emprende una implacable venganza alrededor del mundo contra su antiguo escuadrón de asesinos, culminando en su enfrentamiento final contra Bill.",
       "precio": 50000,
       "categoria": "Películas",
       "disponible": true,
@@ -123,11 +120,7 @@
   ,{
       "id": 14,
       "nombre": "Trainspotting",
-      "descripcion": "Lleva a casa el clásico de culto dirigido por Danny Boyle y protagonizado por Ewan McGregor en formato físico DVD.
-• Género: Drama, Comedia Negra y Crimen.
-• Formato: DVD físico.
-• Sinopsis: Ambientada en Edimburgo, sigue la vida de Mark Renton y su grupo de amigos adictos a la heroína mientras intentan sobrevivir entre el exceso, las estafas y el caos, hasta que Mark decide dar un giro radical para escapar de ese mundo destructivo.
-",
+      "descripcion": "Lleva a casa el clásico de culto dirigido por Danny Boyle y protagonizado por Ewan McGregor en formato físico DVD. • Género: Drama, Comedia Negra y Crimen. • Formato: DVD físico. • Sinopsis: Ambientada en Edimburgo, sigue la vida de Mark Renton y su grupo de amigos adictos a la heroína mientras intentan sobrevivir entre el exceso, las estafas y el caos, hasta que Mark decide dar un giro radical para escapar de ese mundo destructivo.",
       "precio": 30000,
       "categoria": "Películas",
       "disponible": true,
@@ -145,10 +138,7 @@
  ,{
       "id": 16,
       "nombre": "El club de la pelea",
-      "descripcion": "Lleva a casa el clásico de culto dirigido por David Fincher y protagonizado por Brad Pitt, Edward Norton y Helena Bonham Carter en formato físico DVD.
-• Género: Drama, Suspenso Psicológico y Acción.
-• Formato: DVD físico.
-• Sinopsis: Un oficinista insomne y desencantado con su rutina conoce a Tyler Durden, un carismático vendedor de jabón con una filosofía radical. Juntos fundan un club clandestino de peleas que rápidamente evoluciona hacia un movimiento subversivo fuera de control.",
+      "descripcion": "Lleva a casa el clásico de culto dirigido por David Fincher y protagonizado por Brad Pitt, Edward Norton y Helena Bonham Carter en formato físico DVD. • Género: Drama, Suspenso Psicológico y Acción. • Formato: DVD físico. • Sinopsis: Un oficinista insomne y desencantado con su rutina conoce a Tyler Durden, un carismático vendedor de jabón con una filosofía radical. Juntos fundan un club clandestino de peleas que rápidamente evoluciona hacia un movimiento subversivo fuera de control.",
       "precio": 30000,
       "categoria": "Películas",
       "disponible": true,
