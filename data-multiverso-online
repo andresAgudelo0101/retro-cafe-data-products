@@ -8,7 +8,7 @@
       "precio": 30000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/W4x25qrN/IMG-6925.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6925.JPEG?updatedAt=1796768581156"]
     },
     {
       "id": 2,
@@ -17,7 +17,7 @@
       "precio": 800000,
       "categoria": "videojuegos-consolas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/QMF8gJFc/IMG-6907.jpg","https://i.postimg.cc/5tX45SXq/IMG-6908.jpg","https://i.postimg.cc/251kd71x/IMG-6909.jpg","https://i.postimg.cc/yND1hyDL/IMG-6910.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6907.JPEG?updatedAt=1796768580517","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6909.JPEG?updatedAt=1796768581099","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6910.JPEG?updatedAt=1796768580761","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6908.JPEG?updatedAt=1796768581951"]
     },{
       "id": 3,
       "nombre": "El jugador",
@@ -25,7 +25,7 @@
       "precio": 20000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/wMQgxWrJ/IMG-6955.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6955.JPEG?updatedAt=1796768581151"]
     }
     ,{
       "id": 4,
@@ -34,7 +34,7 @@
       "precio": 200000,
       "categoria": "videojuegos-consolas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/vm4Y7t4S/IMG-6911.jpg","https://i.postimg.cc/QMF8gJBL/IMG-6913.jpg","https://i.postimg.cc/5tX45SHW/IMG-6914.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6911.JPEG?updatedAt=1796768581923","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6913.JPEG?updatedAt=1796768581122","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6914.JPEG?updatedAt=1796768580682"]
     }
    ,{
       "id": 5,
@@ -43,7 +43,7 @@
       "precio": 30000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/fyfDWHPT/IMG-6949.jpg","https://i.postimg.cc/j24tq81C/IMG-6950.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6949.JPEG?updatedAt=1796768581145","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6950.JPEG?updatedAt=1796768581478"]
     } 
     ,{
       "id": 6,
@@ -52,7 +52,7 @@
       "precio": 60000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/LsGHxgPc/IMG-6923.jpg","https://i.postimg.cc/KYCZ03LX/IMG-6924.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6923.JPEG?updatedAt=1796768580914","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6924.JPEG?updatedAt=1796768581159"]
     }
    ,{
       "id": 7,
@@ -61,7 +61,7 @@
       "precio": 50000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/nLNH397c/IMG-6926.jpg","https://i.postimg.cc/cJPsFtYr/IMG-6927.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6926.JPEG?updatedAt=1796768581116","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6927.JPEG?updatedAt=1796768581522"]
     },
     {
       "id": 8,
@@ -70,7 +70,7 @@
       "precio": 180000,
       "categoria": "videojuegos-consolas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/x1xjb41c/IMG-6903.jpg","https://i.postimg.cc/P53f8R5v/IMG-6904.jpg","https://i.postimg.cc/5279FR2z/IMG-6905.jpg","https://i.postimg.cc/mgXZF5gH/IMG-6906.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6903.JPEG?updatedAt=1796768580747","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6906.JPEG?updatedAt=1796768581094","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6905.JPEG?updatedAt=1796768581009"]
     }
   ,{
       "id": 9,
@@ -79,7 +79,7 @@
       "precio": 30000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/0Nh8VKmr/IMG-6928.jpg","https://i.postimg.cc/jjBsMnN7/IMG-6929.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6905.JPEG?updatedAt=1796768581009","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6929.JPEG?updatedAt=1796768581965"]
     }
   ,{
       "id": 10,
@@ -88,7 +88,7 @@
       "precio": 25000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/T1Jf2k4z/IMG-6945.jpg","https://i.postimg.cc/fyfDWHPs/IMG-6946.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6945.JPEG?updatedAt=1796768581355","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6946.JPEG?updatedAt=1796768581144"]
     }
    ,{
       "id": 11,
@@ -97,7 +97,7 @@
       "precio": 30000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/Xqk4N2P4/IMG-6947.jpg","https://i.postimg.cc/yxys6fG7/IMG-6948.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6947.JPEG?updatedAt=1796768581108","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6948.JPEG?updatedAt=1796768580933"]
     }
       ,{
       "id": 12,
@@ -106,7 +106,7 @@
       "precio": 40000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/rsNMyhHK/IMG-6953.jpg","https://i.postimg.cc/T1Jf2ksW/IMG-6954.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6953.JPEG?updatedAt=1796768580817","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6954.JPEG?updatedAt=1796768581718"]
     }
   ,{
       "id": 13,
@@ -115,7 +115,7 @@
       "precio": 50000,
       "categoria": "Películas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/rmWq3yC5/IMG-6932.jpg","https://i.postimg.cc/4dtXq4bz/IMG-6933.jpg","https://i.postimg.cc/Qt5jwNkk/IMG-6934.jpg","https://i.postimg.cc/rmWq3yCQ/IMG-6935.jpg","https://i.postimg.cc/Kj2m2XJH/IMG-6941.jpg","https://i.postimg.cc/rskqk6fX/IMG-6942.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6932.JPEG?updatedAt=1796768581464","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6935.JPEG?updatedAt=1796768580915","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6933.JPEG?updatedAt=1796768581085","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6934.JPEG?updatedAt=1796768580929","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6941.JPEG?updatedAt=1796768581468","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6942.JPEG?updatedAt=1796768581172"]
     }
   ,{
       "id": 14,
@@ -124,7 +124,7 @@
       "precio": 30000,
       "categoria": "Películas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/1t6y2Rc4/IMG-6930.jpg","https://i.postimg.cc/LXfmw4BY/IMG-6931.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6930.JPEG?updatedAt=1796768581129","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6931.JPEG?updatedAt=1796768581893"]
     }
   ,{
       "id": 15,
@@ -133,7 +133,7 @@
       "precio": 50000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/tJj9j0BH/IMG-6943.jpg","https://i.postimg.cc/QC3j3LfD/IMG-6944.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6943.JPEG?updatedAt=1796768581178","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6944.JPEG?updatedAt=1796768580869"]
     }
  ,{
       "id": 16,
@@ -142,7 +142,16 @@
       "precio": 30000,
       "categoria": "Películas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/k487zMFj/IMG-6936.jpg","https://i.postimg.cc/5yVfVcnq/IMG-6937.jpg"]
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6936.JPEG?updatedAt=1796768581916","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6937.JPEG?updatedAt=1796768581609"]
+    }
+  ,{
+      "id": 17,
+      "nombre": "God of war 3",
+      "descripcion": "videojuego de play station 3 (usado)",
+      "precio": 50000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6921.JPEG?updatedAt=1796768580737","https://ik.imagekit.io/9tijxmmfo/Fotos%C2%A0en%C2%A0iCloud/IMG_6922.JPEG?updatedAt=1796768581522"]
     }
   ]
 }
