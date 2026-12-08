@@ -4,7 +4,7 @@
     {
       "id": 1,
       "nombre": "Gears of war judgment",
-      "descripcion": "juego de xbox 360 en perfecto estado",
+      "descripcion": "juego de xbox 360 en perfecto estado (usado)",
       "precio": 30000,
       "categoria": "videojuegos",
       "disponible": true,
@@ -20,8 +20,8 @@
       "imagenes": ["https://i.postimg.cc/QMF8gJFc/IMG-6907.jpg","https://i.postimg.cc/5tX45SXq/IMG-6908.jpg","https://i.postimg.cc/251kd71x/IMG-6909.jpg","https://i.postimg.cc/yND1hyDL/IMG-6910.jpg"]
     },{
       "id": 3,
-      "nombre": "libro el jugador",
-      "descripcion": "Autor: Fiodor Dostoievski, libro nuevo",
+      "nombre": "El jugador",
+      "descripcion": "Autor: Fiodor Dostoievski Editorial:comcosur (nuevo)",
       "precio": 20000,
       "categoria": "libros",
       "disponible": true,
@@ -62,7 +62,69 @@
       "categoria": "videojuegos",
       "disponible": true,
       "imagenes": ["https://i.postimg.cc/nLNH397c/IMG-6926.jpg","https://i.postimg.cc/cJPsFtYr/IMG-6927.jpg"]
+    },
+    {
+      "id": 8,
+      "nombre": "Nintendo dsi xl",
+      "descripcion": "Consola Nintendo Dsi XL programada con memoria de 4 GB, cuenta con su cargador",
+      "precio": 180000,
+      "categoria": "videojuegos-consolas",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/x1xjb41c/IMG-6903.jpg","https://i.postimg.cc/P53f8R5v/IMG-6904.jpg","https://i.postimg.cc/5279FR2z/IMG-6905.jpg","https://i.postimg.cc/mgXZF5gH/IMG-6906.jpg"]
     }
-    
+  ,{
+      "id": 9,
+      "nombre": "Killzone 2",
+      "descripcion": "videojuego de play station 3 (usado)",
+      "precio": 30000,
+      "categoria": "videojuegos",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/0Nh8VKmr/IMG-6928.jpg","https://i.postimg.cc/jjBsMnN7/IMG-6929.jpg"]
+    }
+  ,{
+      "id": 10,
+      "nombre": "El Anticristo",
+      "descripcion": "Autor: Friedrich Nietzsche Editorial:comcosur (nuevo)",
+      "precio": 25000,
+      "categoria": "libros",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/T1Jf2k4z/IMG-6945.jpg","https://i.postimg.cc/fyfDWHPs/IMG-6946.jpg"]
+    }
+   ,{
+      "id": 11,
+      "nombre": "Satanás",
+      "descripcion": "Autor: Mario Mendoza, Editorial:Planetalector (nuevo)",
+      "precio": 30000,
+      "categoria": "libros",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/Xqk4N2P4/IMG-6947.jpg","https://i.postimg.cc/yxys6fG7/IMG-6948.jpg"]
+    }
+      ,{
+      "id": 12,
+      "nombre": "El mito de Sísifo",
+      "descripcion": "Autor: Albert Camus, Editorial:random house (nuevo)",
+      "precio": 40000,
+      "categoria": "libros",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/rsNMyhHK/IMG-6953.jpg","https://i.postimg.cc/T1Jf2ksW/IMG-6954.jpg"]
+    }
+  ,{
+      "id": 13,
+      "nombre": "Kill Bill",
+      "descripcion": "Lleva la saga completa de Quentin Tarantino protagonizada por Uma Thurman en formato físico DVD. Género: Acción, Artes Marciales y Suspenso. Formato: DVD físico (incluye Volumen 1 y Volumen 2)",
+      "precio": 50000,
+      "categoria": "Películas",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/rmWq3yC5/IMG-6932.jpg","https://i.postimg.cc/4dtXq4bz/IMG-6933.jpg","https://i.postimg.cc/Qt5jwNkk/IMG-6934.jpg","https://i.postimg.cc/rmWq3yCQ/IMG-6935.jpg","https://i.postimg.cc/Kj2m2XJH/IMG-6941.jpg","https://i.postimg.cc/rskqk6fX/IMG-6942.jpg"]
+    }
+  ,{
+      "id": 14,
+      "nombre": "Trainspin",
+      "descripcion": "Lleva a casa el clásico de culto dirigido por Danny Boyle y protagonizado por Ewan McGregor en formato físico DVD. Género: Drama, Comedia Negra y Crimen. Formato: DVD físico.",
+      "precio": 30000,
+      "categoria": "Películas",
+      "disponible": true,
+      "imagenes": ["https://i.postimg.cc/1t6y2Rc4/IMG-6930.jpg","https://i.postimg.cc/LXfmw4BY/IMG-6931.jpg"]
+    }
   ]
 }
