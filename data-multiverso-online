@@ -13,7 +13,7 @@
     {
       "id": 2,
       "nombre": "Nintendo 3ds xl",
-      "descripcion": Consola Nintendo 3DS XL programada con memoria de 128 GB para que puedas descargar el juego que quieras; cuenta con su lápiz y cargador",
+      "descripcion": "Consola Nintendo 3DS XL programada con memoria de 128 GB para que puedas descargar el juego que quieras; cuenta con su lápiz y cargador",
       "precio": 800000,
       "categoria": "videojuegos-consolas",
       "disponible": true,
