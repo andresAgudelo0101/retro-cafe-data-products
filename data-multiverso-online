@@ -5,36 +5,36 @@
       "id": 1,
       "nombre": "Gears of war judgment",
       "descripcion": "juego de xbox 360 en perfecto estado",
-      "precio": 60000,
+      "precio": 30000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/xd8STCYZ/juego360.png","https://i.postimg.cc/6QqN53wS/juego3602.png"]
+      "imagenes": ["https://i.postimg.cc/W4x25qrN/IMG-6925.jpg"]
     },
     {
       "id": 2,
-      "nombre": "call of duty black ops 3",
-      "descripcion": "juego para playstation 3 en perfecto estado",
-      "precio": 70000,
-      "categoria": "videojuegos",
+      "nombre": "Nintendo 3ds xl",
+      "descripcion": Consola Nintendo 3DS XL programada con memoria de 128 GB para que puedas descargar el juego que quieras; cuenta con su lápiz y cargador",
+      "precio": 800000,
+      "categoria": "videojuegos-consolas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/BvbGQ6sR/juegops3bo3.png","https://i.postimg.cc/vmTdHBMp/juegops3bo3abierto.png"]
+      "imagenes": ["https://i.postimg.cc/QMF8gJFc/IMG-6907.jpg","https://i.postimg.cc/5tX45SXq/IMG-6908.jpg","https://i.postimg.cc/251kd71x/IMG-6909.jpg","https://i.postimg.cc/yND1hyDL/IMG-6910.jpg"]
     },{
       "id": 3,
       "nombre": "libro el jugador",
-      "descripcion": "Autor: Fiodor Dostoievski, Editorial: Alianza Editorial, Año de publicación: 2019, Idioma: Español, ISBN: 9788420679493",
+      "descripcion": "Autor: Fiodor Dostoievski, libro nuevo",
       "precio": 20000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/6QPx7Xp5/librodostoyeski.png"]
+      "imagenes": ["https://i.postimg.cc/wMQgxWrJ/IMG-6955.jpg"]
     }
     ,{
       "id": 4,
       "nombre": "Play station 1",
-      "descripcion": "Consola Play Station 1 slim en buen estado, incluye 1 control  y 4 juegos",
+      "descripcion": "Consola PlayStation 1 slim en buen estado, incluye 1 control, memory card y 4 juegos",
       "precio": 200000,
-      "categoria": "videojuegos",
+      "categoria": "videojuegos-consolas",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/jj1YWbSL/ps1.png","https://i.postimg.cc/fbPQ3NRM/juegosps1.png"]
+      "imagenes": ["https://i.postimg.cc/vm4Y7t4S/IMG-6911.jpg","https://i.postimg.cc/QMF8gJBL/IMG-6913.jpg","https://i.postimg.cc/5tX45SHW/IMG-6914.jpg"]
     }
    ,{
       "id": 5,
@@ -43,7 +43,7 @@
       "precio": 30000,
       "categoria": "libros",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/xdZVk211/libroharry.png"]
+      "imagenes": ["https://i.postimg.cc/fyfDWHPT/IMG-6949.jpg","https://i.postimg.cc/j24tq81C/IMG-6950.jpg"]
     } 
     ,{
       "id": 6,
@@ -52,16 +52,16 @@
       "precio": 60000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/6QqN53tW/juegops3gow.png","https://i.postimg.cc/0Njq2QP5/juegops3gowabierto.png"]
+      "imagenes": ["https://i.postimg.cc/LsGHxgPc/IMG-6923.jpg","https://i.postimg.cc/KYCZ03LX/IMG-6924.jpg"]
     }
    ,{
       "id": 7,
-      "nombre": "Call of duty black ops",
+      "nombre": "Call of duty ghost",
       "descripcion": "videojuego de play station 3 (usado)",
-      "precio": 70000,
+      "precio": 50000,
       "categoria": "videojuegos",
       "disponible": true,
-      "imagenes": ["https://i.postimg.cc/YS0wq9k5/juegops3codb1.png","https://i.postimg.cc/zfv1XB8m/juegops3codb1abierto.png"]
+      "imagenes": ["https://i.postimg.cc/nLNH397c/IMG-6926.jpg","https://i.postimg.cc/cJPsFtYr/IMG-6927.jpg"]
     }
     
   ]
